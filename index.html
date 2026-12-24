@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — GTA Lahore (Minecraft Edition)</title>
+  <meta name="description" content="Official Privacy Policy for GTA Lahore (Minecraft Edition) by Ismail App Studio (com.gtalahore.ismailappstudio)." />
+  <meta name="theme-color" content="#071828" />
+  <style>
+    :root {
+      --bg-deep: #071828;
+      --bg-navy: #0c1d36;
+      --bg-emerald: #0d2c1b;
+      --card-bg: rgba(12, 34, 30, 0.84);
+      --card-bg-alt: rgba(9, 27, 46, 0.84);
+      --emerald-main: #00b894;
+      --emerald-dark: #005a32;
+      --gold: #ffd700;
+      --amber: #ffa502;
+      --cyan: #00d2d3;
+      --green-soft: #2ecc71;
+      --text-primary: #f5f9fc;
+      --text-secondary: #c7d6e2;
+      --text-muted: #8fa6b8;
+      --border-cyan: rgba(0, 210, 211, 0.38);
+      --border-gold: rgba(255, 215, 0, 0.45);
+      --border-subtle: rgba(255, 255, 255, 0.12);
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+      --shadow-card: 0 18px 42px rgba(0, 0, 0, 0.38);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text-primary);
+      background:
+        radial-gradient(circle at 12% 10%, rgba(0, 184, 148, 0.20), transparent 36%),
+        radial-gradient(circle at 88% 12%, rgba(255, 215, 0, 0.14), transparent 32%),
+        radial-gradient(circle at 50% 90%, rgba(0, 210, 211, 0.12), transparent 40%),
+        linear-gradient(155deg, var(--bg-deep) 0%, var(--bg-navy) 48%, var(--bg-emerald) 100%);
+      background-attachment: fixed;
+      min-height: 100vh;
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    /* Subtle blocky/voxel Lahore skyline grid texture matching game art */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 36px 36px;
+      mask-image: radial-gradient(circle at 50% 35%, black 20%, transparent 82%);
+      z-index: 0;
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 28px 18px 60px;
+    }
+
+    /* Hero Banner */
+    .hero {
+      position: relative;
+      background:
+        linear-gradient(125deg, rgba(7, 24, 40, 0.94) 0%, rgba(13, 44, 27, 0.90) 65%, rgba(0, 90, 50, 0.86) 100%);
+      border: 1.5px solid var(--border-gold);
+      border-radius: 24px;
+      padding: 34px 30px 28px;
+      box-shadow: var(--shadow-card), 0 0 0 1px rgba(0, 210, 211, 0.12) inset;
+      overflow: hidden;
+      margin-bottom: 22px;
+    }
+
+    .hero-skyline {
+      position: absolute;
+      right: 16px;
+      bottom: -2px;
+      width: 280px;
+      height: 150px;
+      opacity: 0.16;
+      pointer-events: none;
+    }
+
+    .studio-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--emerald-dark);
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    .hero-top {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .app-emblem {
+      width: 68px;
+      height: 68px;
+      border-radius: 16px;
+      background: linear-gradient(145deg, #0c1d36 0%, #005a32 100%);
+      border: 2px solid var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.45);
+    }
+
+    .hero-titles h1 {
+      font-size: clamp(1.75rem, 4vw, 2.45rem);
+      font-weight: 900;
+      letter-spacing: 0.4px;
+      line-height: 1.12;
+      color: #ffffff;
+    }
+
+    .hero-titles h1 span {
+      color: var(--gold);
+    }
+
+    .hero-subtitle {
+      margin-top: 6px;
+      color: var(--cyan);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.9px;
+      text-transform: uppercase;
+    }
+
+    .hero-desc {
+      margin-top: 16px;
+      max-width: 720px;
+      color: var(--text-secondary);
+      font-size: 15px;
+    }
+
+    .meta-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      background: rgba(7, 24, 40, 0.72);
+      border: 1px solid var(--border-cyan);
+      color: var(--text-primary);
+    }
+
+    .chip.gold {
+      border-color: var(--border-gold);
+      color: var(--gold);
+    }
+
+    .chip.green {
+      border-color: rgba(46, 204, 113, 0.45);
+      color: var(--green-soft);
+    }
+
+    .chip-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--cyan);
+    }
+
+    .chip.gold .chip-dot { background: var(--gold); }
+    .chip.green .chip-dot { background: var(--green-soft); }
+
+    /* Highlight Summary Grid */
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .summary-card {
+      background: var(--card-bg-alt);
+      border: 1px solid var(--border-subtle);
+      border-top: 3px solid var(--emerald-main);
+      border-radius: var(--radius-md);
+      padding: 16px 14px;
+      text-align: left;
+      backdrop-filter: blur(8px);
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+
+    .summary-card:nth-child(2) { border-top-color: var(--gold); }
+    .summary-card:nth-child(3) { border-top-color: var(--cyan); }
+    .summary-card:nth-child(4) { border-top-color: var(--green-soft); }
+
+    .summary-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--border-cyan);
+    }
+
+    .summary-label {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.9px;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .summary-value {
+      font-size: 17px;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .summary-note {
+      font-size: 12px;
+      color: var(--text-secondary);
+      margin-top: 3px;
+    }
+
+    /* Quick Jump Navigation */
+    .toc-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+      padding: 12px 14px;
+      background: rgba(7, 24, 40, 0.72);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      backdrop-filter: blur(8px);
+    }
+
+    .toc-link {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid transparent;
+      transition: all 0.16s ease;
+    }
+
+    .toc-link:hover {
+      color: var(--gold);
+      border-color: var(--border-gold);
+      background: rgba(0, 90, 50, 0.45);
+    }
+
+    /* Policy Section Cards */
+    .section-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-cyan);
+      border-radius: var(--radius-lg);
+      padding: 24px 26px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow-card);
+      backdrop-filter: blur(10px);
+    }
+
+    .section-card.alt {
+      background: var(--card-bg-alt);
+      border-color: rgba(255, 255, 255, 0.16);
+    }
+
+    .section-card.gold-edge {
+      border-color: var(--border-gold);
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .section-num {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, var(--emerald-main), var(--emerald-dark));
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      font-size: 13px;
+      font-weight: 900;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .section-card h2 {
+      font-size: 1.18rem;
+      font-weight: 800;
+      color: #ffffff;
+      letter-spacing: 0.2px;
+    }
+
+    .section-card p {
+      color: var(--text-secondary);
+      font-size: 14.8px;
+      margin-bottom: 10px;
+    }
+
+    .section-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .section-card ul {
+      list-style: none;
+      margin: 10px 0 4px;
+      display: grid;
+      gap: 8px;
+    }
+
+    .section-card li {
+      position: relative;
+      padding-left: 22px;
+      color: var(--text-secondary);
+      font-size: 14.5px;
+    }
+
+    .section-card li::before {
+      content: "";
+      position: absolute;
+      left: 4px;
+      top: 9px;
+      width: 8px;
+      height: 8px;
+      border-radius: 2px;
+      background: var(--gold);
+      box-shadow: 0 0 8px rgba(255, 215, 0, 0.55);
+    }
+
+    .highlight-box {
+      margin-top: 12px;
+      padding: 13px 16px;
+      border-radius: var(--radius-sm);
+      background: rgba(0, 90, 50, 0.36);
+      border-left: 3px solid var(--emerald-main);
+      color: #e4fff6;
+      font-size: 14px;
+    }
+
+    .highlight-box.warn {
+      background: rgba(255, 165, 2, 0.12);
+      border-left-color: var(--amber);
+      color: #fff2d6;
+    }
+
+    /* Data Table */
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-subtle);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.8px;
+      min-width: 520px;
+    }
+
+    thead {
+      background: rgba(0, 90, 50, 0.58);
+    }
+
+    th {
+      text-align: left;
+      padding: 11px 14px;
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.7px;
+      text-transform: uppercase;
+      border-bottom: 1px solid var(--border-gold);
+    }
+
+    td {
+      padding: 11px 14px;
+      color: var(--text-secondary);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      vertical-align: top;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    tbody tr:nth-child(even) {
+      background: rgba(255, 255, 255, 0.025);
+    }
+
+    .tag-local {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 11.5px;
+      font-weight: 700;
+      background: rgba(0, 184, 148, 0.20);
+      color: #6fffe0;
+      border: 1px solid rgba(0, 184, 148, 0.45);
+      white-space: nowrap;
+    }
+
+    .tag-none {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 11.5px;
+      font-weight: 700;
+      background: rgba(255, 215, 0, 0.14);
+      color: var(--gold);
+      border: 1px solid rgba(255, 215, 0, 0.35);
+      white-space: nowrap;
+    }
+
+    /* Contact Card */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 12px;
+    }
+
+    .contact-item {
+      padding: 14px 16px;
+      border-radius: var(--radius-sm);
+      background: rgba(7, 24, 40, 0.65);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .contact-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.9px;
+      color: var(--cyan);
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+
+    .contact-value {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: #ffffff;
+      word-break: break-word;
+    }
+
+    .email-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 16px;
+      padding: 11px 20px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--emerald-main), var(--emerald-dark));
+      border: 1.5px solid var(--gold);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 14px;
+      text-decoration: none;
+      transition: transform 0.15s ease, filter 0.15s ease;
+    }
+
+    .email-btn:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.08);
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      padding: 20px 14px 8px;
+      border-top: 1px solid var(--border-subtle);
+      color: var(--text-muted);
+      font-size: 13px;
+    }
+
+    footer strong {
+      color: var(--gold);
+    }
+
+    .pkg {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12.5px;
+      color: var(--cyan);
+      background: rgba(0, 210, 211, 0.10);
+      padding: 2px 7px;
+      border-radius: 6px;
+    }
+
+    /* Responsive */
+    @media (max-width: 780px) {
+      .summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero {
+        padding: 26px 20px 22px;
+      }
+      .section-card {
+        padding: 20px 18px;
+      }
+      .hero-skyline {
+        display: none;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .summary-grid {
+        grid-template-columns: 1fr;
+      }
+      .app-emblem {
+        width: 58px;
+        height: 58px;
+      }
+    }
+
+    /* Clean Print / PDF Export */
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #111827 !important;
+      }
+      body::before,
+      .toc-bar,
+      .hero-skyline {
+        display: none !important;
+      }
+      .hero,
+      .section-card,
+      .summary-card,
+      .contact-item {
+        background: #ffffff !important;
+        color: #111827 !important;
+        border: 1px solid #cbd5e1 !important;
+        box-shadow: none !important;
+        break-inside: avoid;
+      }
+      .hero-titles h1,
+      .hero-titles h1 span,
+      .section-card h2,
+      .summary-value,
+      .contact-value,
+      th {
+        color: #064e3b !important;
+      }
+      p, li, td, .summary-note, footer {
+        color: #1f2937 !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Hero Header -->
+    <header class="hero">
+      <svg class="hero-skyline" viewBox="0 0 280 150" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <!-- Minimal stylized Minar-e-Pakistan & Badshahi silhouette -->
+        <rect x="0" y="138" width="280" height="12" fill="#FFD700" />
+        <rect x="18" y="96" width="84" height="42" fill="#FFD700" />
+        <path d="M40 96 C40 72 80 72 80 96 Z" fill="#FFD700" />
+        <path d="M24 96 C24 82 40 82 40 96 Z" fill="#FFD700" />
+        <path d="M80 96 C80 82 96 82 96 96 Z" fill="#FFD700" />
+        <rect x="14" y="64" width="7" height="74" fill="#FFD700" />
+        <rect x="99" y="64" width="7" height="74" fill="#FFD700" />
+        <path d="M174 138 L190 120 L226 120 L242 138 Z" fill="#FFD700" />
+        <rect x="200" y="42" width="16" height="78" fill="#FFD700" />
+        <rect x="195" y="62" width="26" height="5" fill="#FFD700" />
+        <rect x="197" y="40" width="22" height="5" fill="#FFD700" />
+        <path d="M201 40 L208 12 L215 40 Z" fill="#FFD700" />
+      </svg>
+
+      <div class="studio-badge">
+        <span>&#9733;</span> Ismail App Studio Presents
+      </div>
+
+      <div class="hero-top">
+        <div class="app-emblem" aria-hidden="true">
+          <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="4" y="31" width="32" height="5" rx="1.5" fill="#00D2D3" />
+            <path d="M11 31 L15 24 L25 24 L29 31 Z" fill="#00B894" />
+            <rect x="17" y="10" width="6" height="14" fill="#FFD700" />
+            <path d="M16 10 L20 3 L24 10 Z" fill="#FFD700" />
+            <rect x="14" y="16" width="12" height="2.4" rx="1" fill="#FFFFFF" />
+          </svg>
+        </div>
+
+        <div class="hero-titles">
+          <h1>Privacy <span>Policy</span></h1>
+          <div class="hero-subtitle">GTA Lahore (Minecraft Edition) &bull; Official Legal Notice</div>
+        </div>
+      </div>
+
+      <p class="hero-desc">
+        Ismail App Studio built <strong>GTA Lahore (Minecraft Edition)</strong> as an offline 3D open-world driving and exploration game inspired by Lahore. Your privacy matters to us: this page clearly explains what information the game handles, where it is stored, and how you stay in full control.
+      </p>
+
+      <div class="meta-chips">
+        <span class="chip gold"><span class="chip-dot"></span>Effective: December 24, 2026</span>
+        <span class="chip"><span class="chip-dot"></span>Version 1.0 (Code 1)</span>
+        <span class="chip green"><span class="chip-dot"></span>100% Offline Gameplay</span>
+        <span class="chip"><span class="chip-dot"></span>Zero Personal Data Collected</span>
+      </div>
+    </header>
+
+    <!-- At-a-Glance Privacy Summary -->
+    <section class="summary-grid" aria-label="Privacy Summary">
+      <div class="summary-card">
+        <div class="summary-label">Data Collected</div>
+        <div class="summary-value">None</div>
+        <div class="summary-note">No name, email, phone, or location collected.</div>
+      </div>
+      <div class="summary-card">
+        <div class="summary-label">Android Permissions</div>
+        <div class="summary-value">Zero</div>
+        <div class="summary-note">No camera, mic, storage, or internet permission.</div>
+      </div>
+      <div class="summary-card">
+        <div class="summary-label">Ads &amp; Trackers</div>
+        <div class="summary-value">Not Used</div>
+        <div class="summary-note">No advertising IDs or third-party analytics SDKs.</div>
+      </div>
+      <div class="summary-card">
+        <div class="summary-label">Game Saves</div>
+        <div class="summary-value">On-Device Only</div>
+        <div class="summary-note">Stored locally inside private app storage.</div>
+      </div>
+    </section>
+
+    <!-- Quick Navigation -->
+    <nav class="toc-bar" aria-label="Table of Contents">
+      <a class="toc-link" href="#overview">1. Overview</a>
+      <a class="toc-link" href="#data">2. Data &amp; Storage</a>
+      <a class="toc-link" href="#permissions">3. Permissions</a>
+      <a class="toc-link" href="#third-party">4. Third-Party Services</a>
+      <a class="toc-link" href="#backup">5. Backups</a>
+      <a class="toc-link" href="#children">6. Children's Privacy</a>
+      <a class="toc-link" href="#rights">7. Control &amp; Deletion</a>
+      <a class="toc-link" href="#changes">8. Policy Updates</a>
+      <a class="toc-link" href="#contact">9. Contact Us</a>
+    </nav>
+
+    <!-- 1. Overview -->
+    <section class="section-card" id="overview">
+      <div class="section-header">
+        <span class="section-num">1</span>
+        <h2>Overview</h2>
+      </div>
+      <p>
+        This Privacy Policy applies to the Android mobile application <strong>GTA Lahore (Minecraft Edition)</strong> (package name <span class="pkg">com.gtalahore.ismailappstudio</span>, version <strong>1.0</strong>), developed and published by <strong>Ismail App Studio</strong>.
+      </p>
+      <p>
+        We respect your privacy and designed this game to run <strong>completely offline</strong> without requiring user accounts, logins, cloud profiles, or personal information of any kind.
+      </p>
+    </section>
+
+    <!-- 2. Information We Collect & Local Storage -->
+    <section class="section-card alt" id="data">
+      <div class="section-header">
+        <span class="section-num">2</span>
+        <h2>Information Collection &amp; Local Game Storage</h2>
+      </div>
+      <p>
+        <strong>We do not collect, transmit, sell, or share any personal information.</strong> We do not operate remote servers to track your gameplay, identity, or device details.
+      </p>
+      <p>
+        To preserve your progress and preferences between play sessions, the game saves the following non-personal gameplay data strictly inside Android's private local storage (<span class="pkg">SharedPreferences</span>):
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Data Category</th>
+              <th>What Is Saved</th>
+              <th>Where It Lives</th>
+              <th>Shared With Us?</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Player Position</strong></td>
+              <td>Last in-game coordinates and facing angle in Lahore.</td>
+              <td><span class="tag-local">Local Device Only</span></td>
+              <td><span class="tag-none">Never</span></td>
+            </tr>
+            <tr>
+              <td><strong>Game Progress</strong></td>
+              <td>Virtual PKR cash balance, completed mission count, and unlocked vehicles.</td>
+              <td><span class="tag-local">Local Device Only</span></td>
+              <td><span class="tag-none">Never</span></td>
+            </tr>
+            <tr>
+              <td><strong>Game Settings</strong></td>
+              <td>Sound toggle, vibration toggle, graphics quality mode, and camera sensitivity.</td>
+              <td><span class="tag-local">Local Device Only</span></td>
+              <td><span class="tag-none">Never</span></td>
+            </tr>
+            <tr>
+              <td><strong>Personal Info</strong></td>
+              <td>Name, email, phone number, photos, contacts, or GPS location.</td>
+              <td><span class="tag-none">Not Collected</span></td>
+              <td><span class="tag-none">Never</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 3. Device Permissions -->
+    <section class="section-card" id="permissions">
+      <div class="section-header">
+        <span class="section-num">3</span>
+        <h2>Device Permissions</h2>
+      </div>
+      <p>
+        GTA Lahore (Minecraft Edition) follows strict data minimization principles and requests <strong>no runtime or sensitive Android permissions</strong>. The app does not access your:
+      </p>
+      <ul>
+        <li>Camera or Microphone</li>
+        <li>Precise or Approximate GPS Location</li>
+        <li>Photos, Videos, Media, or External Files</li>
+        <li>Contacts, Call Logs, or SMS Messages</li>
+        <li>Phone State, Device Identifiers, or Background Internet Traffic</li>
+      </ul>
+      <div class="highlight-box">
+        The game only runs inside its own sandboxed app space and renders its 3D world locally on your device.
+      </div>
+    </section>
+
+    <!-- 4. Third-Party Services, Ads & Analytics -->
+    <section class="section-card alt" id="third-party">
+      <div class="section-header">
+        <span class="section-num">4</span>
+        <h2>Third-Party Services, Ads &amp; Analytics</h2>
+      </div>
+      <p>
+        In version <strong>1.0</strong>, GTA Lahore (Minecraft Edition) does <strong>not</strong> integrate any active third-party advertising networks, crash-reporting trackers, social login SDKs, or analytics platforms.
+      </p>
+      <p>
+        If you download the app through Google Play, Google Play itself may collect standard platform-level diagnostics or install information under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" style="color: #00d2d3; text-decoration: underline;">Google's Privacy Policy</a>. Ismail App Studio does not receive personal identity information from Google Play.
+      </p>
+      <div class="highlight-box warn">
+        If future updates ever introduce online features, leaderboards, cloud saves, or advertisements, we will update this Privacy Policy and Google Play Data Safety disclosures beforehand.
+      </div>
+    </section>
+
+    <!-- 5. Device Backups & Security -->
+    <section class="section-card" id="backup">
+      <div class="section-header">
+        <span class="section-num">5</span>
+        <h2>Android Auto Backup &amp; Security</h2>
+      </div>
+      <p>
+        The app enables standard Android system backup so you do not lose your saved cars, cash, or mission progress when switching phones. Any backup copy is handled directly by the Android operating system and your personal Google account settings — <strong>Ismail App Studio cannot read or access those backups.</strong>
+      </p>
+      <p>
+        You can disable app backups anytime from your Android device's <strong>Settings &rarr; Google &rarr; Backup</strong> menu. Because gameplay data stays offline inside Android's sandboxed private app directory, other apps on your device cannot access it.
+      </p>
+    </section>
+
+    <!-- 6. Children's Privacy -->
+    <section class="section-card alt" id="children">
+      <div class="section-header">
+        <span class="section-num">6</span>
+        <h2>Children's Privacy</h2>
+      </div>
+      <p>
+        Because GTA Lahore (Minecraft Edition) does not collect personal information, require account registration, display behavioral ads, or enable chat with strangers, we do not knowingly collect any personal data from children under the age of 13 (or the minimum age applicable in your region).
+      </p>
+      <p>
+        If you are a parent or guardian and believe any personal data has been provided to us (for example via email), please contact us immediately and we will promptly delete it.
+      </p>
+    </section>
+
+    <!-- 7. Your Control & Data Deletion -->
+    <section class="section-card" id="rights">
+      <div class="section-header">
+        <span class="section-num">7</span>
+        <h2>Your Control &amp; Data Deletion</h2>
+      </div>
+      <p>
+        Since all save data lives exclusively on your device, you have instant and complete control over it at any time:
+      </p>
+      <ul>
+        <li><strong>Reset in Settings:</strong> Use the in-game Settings menu to reset progress.</li>
+        <li><strong>Clear App Storage:</strong> Open Android <em>Settings &rarr; Apps &rarr; GTA Lahore (Minecraft Edition) &rarr; Storage &rarr; Clear Storage</em> to erase all saved data.</li>
+        <li><strong>Uninstall:</strong> Removing the app permanently deletes its local save files from your device.</li>
+      </ul>
+    </section>
+
+    <!-- 8. Changes to This Privacy Policy -->
+    <section class="section-card alt" id="changes">
+      <div class="section-header">
+        <span class="section-num">8</span>
+        <h2>Changes to This Privacy Policy</h2>
+      </div>
+      <p>
+        We may update this Privacy Policy from time to time to reflect new game features, improvements, or legal requirements. Whenever we make changes, we will post the updated version on this page and revise the <strong>Effective Date</strong> at the top.
+      </p>
+    </section>
+
+    <!-- 9. Contact Us -->
+    <section class="section-card gold-edge" id="contact">
+      <div class="section-header">
+        <span class="section-num">9</span>
+        <h2>Contact Us</h2>
+      </div>
+      <p>
+        If you have any questions, suggestions, or privacy concerns regarding <strong>GTA Lahore (Minecraft Edition)</strong>, please reach out to us directly:
+      </p>
+
+      <div class="contact-grid">
+        <div class="contact-item">
+          <div class="contact-label">Developer / Studio</div>
+          <div class="contact-value">Ismail App Studio</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Application &amp; Package</div>
+          <div class="contact-value">GTA Lahore (Minecraft Edition)<br /><span class="pkg">com.gtalahore.ismailappstudio</span></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Support Email</div>
+          <div class="contact-value">savingsecretsbyismail@gmail.com</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Effective Date &amp; Version</div>
+          <div class="contact-value">December 24, 2026 &bull; App v1.0</div>
+        </div>
+      </div>
+
+      <a class="email-btn" href="mailto:savingsecretsbyismail@gmail.com?subject=Privacy%20Inquiry%20-%20GTA%20Lahore%20(v1.0)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+        </svg>
+        Email Ismail App Studio
+      </a>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 <strong>Ismail App Studio</strong> &bull; GTA Lahore (Minecraft Edition) &bull; All rights reserved.</p>
+      <p style="margin-top: 6px;">Package: <span class="pkg">com.gtalahore.ismailappstudio</span> &bull; Made for Lahore Open World v1.0</p>
+    </footer>
+  </div>
+</body>
+</html>
